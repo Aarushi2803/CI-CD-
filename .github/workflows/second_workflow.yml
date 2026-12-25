@@ -1,0 +1,13 @@
+name: second_wf
+on: push
+jobs: 
+    hello-jobs:
+        runs-on: ubuntu-latest
+        steps:
+          - name: "welcome"
+            run: echo "welcome to the code sbs"
+    Byeye-jobs:
+        runs-on: ubuntu-latest
+        steps:
+          - name: "bye"
+            run: echo "bye bye to the code sbs"
